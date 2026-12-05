@@ -1,0 +1,23 @@
+fruits=["apple","banana","orange","mango"]
+print(fruits)
+fruits.append("mango")
+print(fruits)
+fruits.remove("banana")
+print(fruits)
+fruits[3]="grapes"
+print(fruits)
+fruits.insert(1,"kiwi")
+print(fruits)
+vegetables=["carrot","potato","tomato"]
+print(vegetables)
+fruits.extend(vegetables)
+print(fruits)
+fruits+=vegetables
+print(fruits)
+deleted=fruits.pop(6)
+print(fruits)
+print(deleted)
+del fruits[2]
+print(fruits)
+fruits.clear()
+print(fruits)
